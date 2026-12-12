@@ -1,0 +1,10 @@
+/* Portfolio-specific refinements. Shared article and services layouts are unchanged. */
+.portfolio-home {--mint:#c5dcd0;--paper:#f8f6f0;--gold:#d8b27f}
+.portfolio-home ::selection{background:#d6bb92;color:#142b39}
+.portfolio-home .monogram{border-color:var(--gold);color:#eddbc3;border-radius:50%}
+.portfolio-home .hero-grid{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(2rem,7vw,7rem)}
+.portfolio-home h1{font-size:clamp(3.2rem,6.6vw,6rem);letter-spacing:-.04em;line-height:1.04}
+.portfolio-home h1 i{font-weight:400;color:var(--gold)}
+.work-index{width:min(100%,360px);justify-self:end}.work-index img{width:100%;height:auto;max-height:165px;display:block;margin-bottom:1.25rem}.work-index a{display:flex;align-items:center;gap:1rem;padding:.7rem 0;border-top:1px solid #536872;font-size:1.03rem}.work-index a span,.work-index a b{color:var(--gold);font-variant-numeric:tabular-nums}.work-index a span{font-size:.77rem}.work-index a b{margin-left:auto;font-weight:400}
+.portfolio-home #sample{margin:0 0 2.2rem}.portfolio-home #sample .repo-row{padding-block:1.8rem}.portfolio-home .section-heading .eyebrow,.portfolio-home .experience-heading .eyebrow{display:none}
+@media(max-width:760px){.portfolio-home .hero-grid{grid-template-columns:minmax(0,1fr);gap:1.6rem;padding-block:2.5rem}.work-index{width:100%;justify-self:stretch}.work-index img{display:none}.portfolio-home h1{font-size:clamp(2.8rem,11vw,4.7rem)}}
